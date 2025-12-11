@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sasikumar P — Full Stack Java Developer</title>
+
+  <link rel="stylesheet" href="css/style.css?v=2" />
+</head>
+
+<body>
+
+  <!-- LOADER -->
+  <div id="loader"><div class="spinner"></div></div>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <div class="brand">
+        <a href="#hero" class="logo">Sasikumar P</a>
+        <span class="role">Full Stack Java Developer</span>
+      </div>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+
+        <div class="hero-left">
+          <h1>Hi, I'm <span class="name-highlight">Sasikumar P</span></h1>
+
+          <h2 class="typing-text"><span>Full Stack Java Developer</span></h2>
+
+        </div>
+
+        <div class="hero-right">
+          <img 
+            src="images/SasikumarImage.jpg"
+            id="profile-image"
+            alt="Profile"
+            class="profile-image"
+            onerror="this.style.display='none'"
+          >
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects-section">
+      <div class="container section-inner">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-sub">Backend, Microservices, Cloud Integrations & Scalable Architecture</p>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="experience-section">
+      <div class="container section-inner">
+        <h2 class="section-title">Experience & Education</h2>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills-section">
+      <div class="container section-inner">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+      <div class="container section-inner">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-grid" id="contact-grid"></div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Sasikumar P — All rights reserved.</p>
+    </footer>
+
+  </main>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lb-close">✕</button>
+    <button class="lb-prev" id="lb-prev">⟨</button>
+
+    <div class="lb-content">
+      <img id="lb-image" class="lb-image" src="" alt="">
+      <div class="lb-caption" id="lb-caption"></div>
+    </div>
+
+    <button class="lb-next" id="lb-next">⟩</button>
+  </div>
+
+  <!-- JS FILES -->
+  <script src="js/constants.js"></script>
+  <script src="js/main.js"></script>
+
+  <script>
+    // update year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // remove loader after load
+    window.addEventListener("load", () => {
+      const loader = document.getElementById("loader");
+      loader.style.opacity = "0";
+      setTimeout(() => loader.remove(), 350);
+    });
+  </script>
+
+</body>
+</html>
